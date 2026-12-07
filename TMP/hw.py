@@ -106,8 +106,8 @@ class WebContentFilter:
 if __name__ == "__main__":
     # 示例配置
     urls = [
-        "https://raw.githubusercontent.com/bj123sd/hycg/refs/heads/main/tv.txt",
-        "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt"
+        "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt",
+        "https://raw.githubusercontent.com/bj123sd/hycg/refs/heads/main/tv.txt"
     ]
     
     # 过滤包含IPTV或直播的#genren#段
