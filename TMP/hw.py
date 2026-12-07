@@ -111,7 +111,7 @@ if __name__ == "__main__":
     ]
     
     # 过滤包含IPTV或直播的#genren#段
-    exclude_segment_words = ["IPTV", "直播"]
+    exclude_segment_words = ["IPTV", "直播","央卫","代理"]
     
     # 过滤包含sss的行
     exclude_line_words = ["PLTV","央视","CGTN","IPTV","體育","卫视"]
