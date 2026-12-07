@@ -107,14 +107,14 @@ if __name__ == "__main__":
     # 示例配置
     urls = [
         "https://raw.githubusercontent.com/bj123sd/hycg/refs/heads/main/tv.txt",
-        #"https://example.com/page2"
+        "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt"
     ]
     
     # 过滤包含IPTV或直播的#genren#段
     exclude_segment_words = ["IPTV", "直播"]
     
     # 过滤包含sss的行
-    exclude_line_words = ["PLTV","央视","CGTN","IPTV","體育"]
+    exclude_line_words = ["PLTV","央视","CGTN","IPTV","體育","卫视"]
     
     # 创建过滤器实例
     filter = WebContentFilter()
