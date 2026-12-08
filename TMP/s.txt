@@ -9,7 +9,6 @@ hycg,#genre#
 河北|任丘综合,https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 河北|枣强综合,http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8
 河北|肃宁一套,http://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
-河北|青县新闻,https://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8
 河北|丰宁综合频道,https://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8
 河北|兴隆综合频道,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 河北|南和影视频道,https://jwcdnqx.hebyun.com.cn/live/NHTV2/1500k/tzwj_video.m3u8
@@ -34,18 +33,17 @@ hycg,#genre#
 河北|邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 山西|古交综合,http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
 山西|古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
+山西|娄烦综合,https://d2lp2ch2.live.sxmty.com/live/hls/dd05b3d63074444abe815913a24d3a35/4c59b61fb67f4a45b7fa1f8416b9fffb-1.m3u8
 山西|安泽综合,https://qnwjgp6u.live.sxmty.com/live/hls/dbc13d75496d4203ae47dbefbc4ecec2/f6f863a0944346819c63bb413b5bd35c.m3u8
+山西|定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8
 山西|平顺综合,http://player4.juyun.tv/tv/149466149.m3u8
 山西|晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 山西|汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
 山西|阳曲综合,https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8
-山西|壶关电视台,http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
 山西|左云电视台,https://wu31afbh.live.sxmty.com/live/hls/c5a0ebd3e73b4c4cbc91ea3b9abf1f54/51859030f2384070bf5bedce43126f6b-1.m3u8
 山西|万荣综合频道,http://60.222.246.220:19433/hls1.m3u8
-山西|上党区电视台,http://zhibo.czmarathon.net/cdd/TVLive.m3u8?auth_key=1724143889-0-0-929d4ecd8b7700822ec202b14ebc6c3c
 山西|垣曲综合频道,https://media.yqrmt.com/hls/hd-live.m3u8
 山西|屯留综合频道,https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
-山西|平遥新闻综合,https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8
 山西|平鲁综合频道,http://player4.juyun.tv/tv/167019161.m3u8
 山西|怀仁综合频道,http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
 山西|晋城文化生活,http://live.jinnews.com.cn/ggpd/sd/live.m3u8
@@ -111,7 +109,9 @@ hycg,#genre#
 上海|东方购物,http://ocj2.kksmg.com/ocj2/ocj2.m3u8
 上海|嘉定电视台,http://5730.liveplay.myqcloud.com/live/jcmcTV.m3u8
 上海|金山电视台,https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8
+江苏|句容党建频道,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
 江苏|句容影视频道,http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
+江苏|句容新闻综合,http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
 江苏|句容生活频道,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
 江苏|吴江新闻综合,https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 江苏|徐州公共频道,http://stream3.huaihai.tv/xz4t/sd/live.m3u8
@@ -133,7 +133,6 @@ hycg,#genre#
 江苏|苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 江苏|苏州生活资讯,http://36.137.190.15:5021/live_hls/4/playlist.m3u8
 江苏|苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-江苏|苏州社会经济,http://36.137.190.15:5021/live_hls/2/playlist.m3u8
 江苏|邳州综合频道,https://liveplus.pznews.com/pzzhpd/sd/live.m3u8
 江苏|镇江新闻时政,http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 江苏|镇江民生频道,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
@@ -144,7 +143,6 @@ hycg,#genre#
 浙江|浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江|浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 浙江|浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-浙江|上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 浙江|青田电视台,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 浙江|上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 浙江|东阳新闻综合,http://play-sh13.quklive.com/live/1681113308206040.m3u8?auth_key=2028413158-ad2723c5e94045f393c4ccc595b573f9-0-c75b8d81f4470e67519c154e85115a4e
@@ -181,10 +179,9 @@ hycg,#genre#
 浙江|绍兴新闻综合,https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8
 浙江|缙云综合频道,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 浙江|舟山新闻综合,https://l.cztvcloud.com/channels/lantian/sxchannel11/1080p.m3u8
-浙江|萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 浙江|萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+浙江|萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 浙江|衢州新闻综合,https://l.cztvcloud.com/channels/lantian/sxchannel08/1080p.m3u8
-浙江|衢江新闻综合,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 浙江|诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 浙江|象山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 浙江|金华新闻综合,https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8
@@ -221,10 +218,6 @@ hycg,#genre#
 福建|邵武新闻频道,http://lxhls.yisoftai.com/live/hw_lxlive.m3u8
 江西|德兴新闻综合,http://218.64.164.152:5021/live_hls/2/playlist.m3u8
 山东|临沂公共频道,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel115062/playlist.m3u8
-山东|临沂经济频道,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8
-山东|临沂综合频道,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
-山东|菏泽新闻综合,http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
-山东|菏泽经济生活,http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 河南|河南新闻,https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
 河南|郑州教育频道,https://livezzutv.chinamcache.com/zb02/zb02.m3u8?auth_key=1694413413-0-0-fdccf5824fa42b4a2e285f73e7d2d12b
 河南|驻马店公共频道,https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
@@ -237,6 +230,8 @@ hycg,#genre#
 湖北|咸丰新闻综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3567.m3u8?auth_key=4867549325-0-0-cc7ce201270f1bfda8bd5c54e0e5739c&extra_key=hKfYhS2z6614oV0yCs-AFVt7IpvlJJgoGCHOij1q2onFz-Yr5Us2Cd41rIlv4l1XjWrMXCVgYMdOmrNAgjF2W_2a6vxf1HxtHHoYEC6BCIqSeo4VGtaHFxadD2xtzAtmsjFPKB3DP_Ev_ci_KC8TQllAks-AnwmJWoohc4XLA6Q
 湖北|宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 湖北|江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
+湖北|荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
+湖北|荆门科教文旅,http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
 湖南|中方综合,https://liveplay-srs.voc.com.cn/hls/tv/18_3aa230.m3u8
 湖南|城步电视,https://liveplay-srs.voc.com.cn/hls/tv/169_b4d7a4.m3u8
 湖南|新晃时政,https://liveplay-srs.voc.com.cn/hls/tv/23_5d556a.m3u8
@@ -270,7 +265,6 @@ hycg,#genre#
 湖南|衡阳县时政综合,https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8
 广东|东莞综合,https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
 广东|汕尾综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
-广东|韶关综合,https://live.sgmsw.cn/hls/lhx1FUeZg/playlist.m3u8
 广西|凌云综合,https://lives.myun.tv/live/lnp683z5.m3u8
 广西|凌云综合,https://rtmp.gdlive.gdmain.com/live/lnp683z5.m3u8
 广西|广西国际,http://198.204.228.26/live/gxgj.m3u8
@@ -286,6 +280,7 @@ hycg,#genre#
 广西|南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 广西|来宾新闻荟萃,http://zb.gxlbamc.com:1935/live/xwhc.stream/playlist.m3u8
 广西|来宾综合频道,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
+广西|玉林新闻综合,http://51742.hlsplay.aodianyun.com/tv_radio_51742/tv_channel_3289.m3u8?auth_key=4846965841-0-0-9764667fa15da8675d9343a9d685e93b&extra_key=3G7phQNujucfjDfVZX7XtFsfMjeELWIZpjNRADdYpRWOUdAykIw7RkxbAmiF9U934MKf8LNlRPUVp9ooT4UEvKJQlaJrZuMqJnw-UvayII5G4kw7jFgAqhhjpD4DC7gyZEtynT7zMnF8xzE3J1g6soaagSkmkag_tsjqRTH1zeM
 重庆|巴南综合频道,http://live.cqbntv.com/bnmc/tv0709.m3u8
 重庆|江津新闻综合,http://222.179.155.21:1935/ch1.m3u8
 重庆|璧山综合频道,http://222.179.42.129:8181/hls1.m3u8
@@ -330,13 +325,12 @@ hycg,#genre#
 四川|泸州新闻综合,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 四川|泸州科教生活,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
 四川|洪雅新闻综合,https://dg1sy-livehls.migucloud.com/live/TIMV9AKA_C0/playlist.m3u8
-四川|渠县新闻综合,http://183.222.248.153:81/hls/cfp2p8m3.m3u8
 四川|珙县综合频道,http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
 四川|盐边综合频道,http://live.ybrmt.cn/ybtv/sd/live.m3u8
 四川|石棉综合频道,https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8
-四川|筠连综合频道,https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
 四川|荣县综合频道,https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
 四川|荥经综合频道,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+四川|西昌综合频道,http://xcfb.screx.com.cn:18085/hlsnew1/channel1.m3u8
 四川|金川乡村频道,http://live.jinchuanrmt.com:90/live/jcxc.m3u8
 四川|金川乡村频道,http://139.203.180.9:90/live/jcxc.m3u8
 四川|金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8
@@ -364,10 +358,6 @@ hycg,#genre#
 云南|昭通一套,https://hwapi.yntv.net/ew265l/5fkqnm.m3u8
 云南|昭通三套,https://hwapi.yntv.net/9nwc4s/y7445b.m3u8
 云南|楚雄新闻,https://hwapi.yntv.net/ew265l/848y54.m3u8
-云南|江川综合,https://zb-live.ynurl.com/jiangchuan/ad8dc86f-f35a-4203-85f0-dfd0eef52d18.m3u8
-云南|玉溪综合,https://hwapi.yntv.net/r5fc3f/4kzlat_hd.m3u8
-云南|玉溪综合,https://hwapi.yntv.net/r5fc3f/4kzlat.m3u8
-云南|耿马综合,https://hwapi.yntv.net/48td74/1t0g2n.m3u8
 云南|陆良新闻,https://hwapi.yntv.net/9327b6/v8i7rf.m3u8
 云南|巍山综合频道,https://hwapi.yntv.net/euxv6l/5q7637.m3u8
 云南|怒江新闻综合,https://hwapi.yntv.net/s5xpv2/9r4ei4.m3u8
@@ -388,8 +378,6 @@ hycg,#genre#
 甘肃|兰州新闻综合,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 甘肃|古浪综合频道,https://play.kankanlive.com/live/1711282408137964.m3u8
 甘肃|天祝综合频道,https://play.kankanlive.com/live/1656487214793905.m3u8
-甘肃|定西文旅生活,https://play.kankanlive.com/live/1745232082475287.m3u8
-甘肃|定西综合频道,https://play.kankanlive.com/live/1745232061100288.m3u8
 甘肃|平凉新闻综合,https://play.kankanlive.com/live/1694661314645984.m3u8
 甘肃|平川综合频道,https://play.kankanlive.com/live/1756258234024340.m3u8
 甘肃|庆阳文体旅游,https://play.kankanlive.com/live/1704770893271981.m3u8
@@ -397,7 +385,6 @@ hycg,#genre#
 甘肃|张掖农业旅游,https://play.kankanlive.com/live/1720583009200246.m3u8
 甘肃|张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8
 甘肃|永昌综合频道,https://play.kankanlive.com/live/1652755738635915.m3u8
-甘肃|甘南综合频道,https://play.kankanlive.com/live/1711955176432990.m3u8
 甘肃|白银综合频道,http://play.kankanlive.com/live/1720408089419110.m3u8
 甘肃|西峰综合频道,https://play.kankanlive.com/live/1683944827526991.m3u8
 甘肃|陇西综合频道,https://play.kankanlive.com/live/1733904632183369.m3u8
@@ -405,6 +392,7 @@ hycg,#genre#
 新疆|塔城二套,http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 新疆|呼图壁一套,http://222.80.186.118:8088/live/video.m3u8
 新疆|吉木萨尔综合,http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8
+新疆|吉木萨尔综合,http://218.31.201.189:9000/shiping1/prog_index.m3u8
 新疆|奇台综合频道,http://117.146.76.46:9090/stream1/m2e2000.m3u8
 新疆|奎屯汉语综合,http://218.84.12.186:8001/hls/main/playlist.m3u8
 新疆|福海汉语综合,http://222.81.86.42:8060/hls/ch3/ch3.m3u8
@@ -422,7 +410,6 @@ hycg,#genre#
 影视轮播|CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
 影视轮播|CHC家庭影院,http://198.204.228.26/live/chcjt.m3u8
 其他|早期教育 [720P],http://38.75.136.137:98/gslb/dsdqbv/zqjy.m3u8?auth=test20251009
-其他|中央新影-中学生,http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 MTVLIVE,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 AMC音乐,https://AMChls.wns.live/hls/stream.m3u8
 Persiana Music,https://musichls.persiana.live/hls/stream.m3u8
@@ -1363,6 +1350,7 @@ BRTV国际频道,http://route.079915.xyz:4022/rtp/239.3.1.235:8000
 滦南,http://8.130.49.89/live/lntv1.m3u8
 滦南娱乐,http://8.130.49.89/live/lntv2.m3u8
 三河县,https://jwcdnqx.hebyun.com.cn/live/jiyunsanhe3/1500k/tzwj_video.m3u8
+清县新闻综合,https://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8
 萧宁一套,https://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
 清苑新闻综合,http://jwcdnqx.hebyun.com.cn/live/qyxwpd/1500k/tzwj_video.m3u8
 徐水,http://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8
@@ -1522,13 +1510,13 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 晋中,https://live.jztvnews.cn/lsdream/40Xc057/1000/live.m3u8
 晋中公共,https://live.jztvnews.cn/lsdream/8i6Yd67/1000/live.m3u8
 平顺,http://player4.juyun.tv:80/tv/149466149.m3u8
-娄烦,https://d2lp2ch2.live.sxmty.com/live/hls/dd05b3d63074444abe815913a24d3a35/4c59b61fb67f4a45b7fa1f8416b9fffb-1.m3u8
 潞城,http://59.48.42.8:62204/lucheng.m3u8
 原平综合,http://xkmspyxn.live.sxmty.com/live/hls/f9656a0b2386464d972a0871a16d2fed/8a25d45c2f98451da8927c088f189446.m3u8
 古县,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
 太谷,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?z
 怀仁,https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
 屯留,http://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
+壶关,http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
 原平,https://xkmspyxn.live.sxmty.com/live/hls/f9656a0b2386464d972a0871a16d2fed/8a25d45c2f98451da8927c088f189446.m3u8
 高平,https://live.gprmt.cn/gprmnews/playlist.m3u8
 平遥融媒,http://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05.m3u8
@@ -1619,7 +1607,6 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 泰州1,http://222.130.32.241:7788/639731818
 张家港民生,http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/playlist.m3u8
 江阴,http://221.228.70.101:8080/live/xinwen.m3u8
-句容,http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
 常熟,http://cstvplay.21cs.cn/kcsapp/cstv1.m3u8
 常熟民生,http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
 靖江,http://visit.jjbctv.com:1935/live/_definst_/xwzhmb/playlist.m3u8
@@ -1667,10 +1654,12 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 绍兴,http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
 绍兴公共频道,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
 绍兴文化影视,http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 嵊州,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 衢州,http://zj-zb-lt.sohu.blog:7912/rtp/233.50.202.12:5140
 龙游生活,https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 龙游,https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+衢江,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 龙泉,https://ali-xwl.cztv.com:443/live/quzhouds.m3u8
 庆元,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
@@ -1823,12 +1812,16 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 青岛一,http://120.224.84.170:8085/hls/11/index.m3u8
 青岛三,http://120.224.84.170:8085/hls/3/index.m3u8
 青岛教育,http://120.224.84.170:8085/hls/6/index.m3u8
+菏泽1,http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
+菏泽2,http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 济宁公共,https://srs.jnnews.tv/video/JTV-3/index.m3u8
 济宁生活,https://srs.jnnews.tv/video/JTV-2/index.m3u8
 济宁综合,https://srs.jnnews.tv/video/JTV-1/index.m3u8
 烟台公共,http://xiaole51.3322.org:7000/rtp/239.253.248.252:8000
 烟台,http://xiaole51.3322.org:7000/rtp/239.253.248.254:8000
 烟台影视,http://xiaole51.3322.org:7000/rtp/239.253.248.250:8000
+临沂综合,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
+临沂公共,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8
 福建综合,http://woc.iiiya.cn:18888/rtp/239.61.4.1:1025
 福建新闻,http://woc.iiiya.cn:18888/rtp/239.61.4.4:1025
 福建文旅体育,http://woc.iiiya.cn:18888/rtp/239.61.4.6:1025
@@ -1906,7 +1899,6 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 赤壁,http://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90d01dc5111710ab4196d08997323917
 崇阳,http://61.184.176.248:10500/live/live.m3u8
 嘉鱼,http://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
-荆门,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 随州,https://34766.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_304.m3u8?auth_key=3302215019-0-0-de184e5122771cc495e468e9c7436cef&extra_key=Gpp9OoaDCH7QYfDm16Wcl4hKcngRCXVGx9VcHeaQX930Ka3v-c4mV2j97p_kbvdufvKF3Q6wFS1W_H1aXcWh_V1jOTCERh56NU_qMoXr0phq-bmgkVoBH38ozPxOe3-ykriQMcm-F2_pLFglvV2A78dDHi093smvbecTkzhTa9c
 随州农村,http://34766.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_305.m3u8?auth_key=3302215637-0-0-ced6f406c4ff6e16edb0959f7d6600c5&extra_key=Z7grDZO4e_1OJTbTzz9CB1XhDyBay1lf_GPwKh_Q1ye7qTAt80lk4bAnyqM1YtS7-cCnEE600CDUMfLyba0O3pOROiZm7BHYTGFQuWxWiS176QsQu9OY_VTcvIkwzij3U_hgBqEW2Ko-M2oKgnFWVKgLft8SROIMGz1ZpWAPorQ
 巴东,http://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3522.m3u8?auth_key=4860354782-0-0-0bc026e554be331e11f9118a5507dbd6&extra_key=du5v5yekM-ggopdZ_sngtTZ65Uth9WDHICSAwr25ENDQIdlV3Yd2lHeLSlp5B8KLBoWG0nmJUj1QO75vWPg_oNJJLOYxRTOV57psEWQI4qKLGvWzL9PBysSluKuq-Ux9lJltJgQb5lWNdWOKYZiLcxSGG_008O5kq4mJC8KOxeo
@@ -2067,7 +2059,6 @@ https://citymlive.sxrtv.com/live/sxtymlive.m3u8?hwSecret=627eceff1f334391afbb43d
 梧州新闻,http://live.wuzhourm.cn:80/xwzh/index.m3u8
 梧州教育生活,http://live.wuzhourm.cn:80/jysh/index.m3u8
 云观柳州,http://live.lzxinwenwang.com/live/yunguanliuzhou2.m3u8
-玉林,http://51742.hlsplay.aodianyun.com/tv_radio_51742/tv_channel_3289.m3u8?auth_key=4846965841-0-0-9764667fa15da8675d9343a9d685e93b&extra_key=3G7phQNujucfjDfVZX7XtFsfMjeELWIZpjNRADdYpRWOUdAykIw7RkxbAmiF9U934MKf8LNlRPUVp9ooT4UEvKJQlaJrZuMqJnw-UvayII5G4kw7jFgAqhhjpD4DC7gyZEtynT7zMnF8xzE3J1g6soaagSkmkag_tsjqRTH1zeM
 桂林,rtmp://mchb.gltvs.com/live/TVxw
 桂林科教,rtmp://mchb.gltvs.com/live/TVkj
 北海,https://bhlive.gxbhxww.cn/live/xwzh20250801.m3u8
@@ -2294,6 +2285,7 @@ CCTV-1 综合,http://223.86.170.98:4500/rtp/239.10.0.57:5140$1080p
 南部综合频道,http://pili-live-rtmp.148.i2863.com/i2863-148/live_148_811389.m3u8
 沐川,https://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8
 沙湾,http://tvfile.swrmt.cn:80/nmip-media/channellive/channel100064/playlist.m3u8
+渠县,http://183.222.248.153:81/hls/cfp2p8m3.m3u8
 阆中,http://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
 乐山i乐山,http://p8.vzan.com/slowlive/147517797332177132/live.m3u8
 乐山犍为,http://r8.vzan.com:80/v/slowlive_230559508552681163.m3u8
@@ -2319,7 +2311,6 @@ CCTV-1 综合,http://223.86.170.98:4500/rtp/239.10.0.57:5140$1080p
 汶川,http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd
 武胜,http://wspull.wsxrmt.com.cn/live/fb899c55019310000893a7cd00000000.flv?wsSecret=312eb7e98d0f3649eca9b034d3cfa858&wsTime=2019657600
 武胜,http://wspull.wsxrmt.com.cn/live/fb899c55019310000893a7cd00000000/playlist.m3u8?wsSecret=49781046550db1e8434768dc478f8b59&wsTime=2019657600
-西昌,http://xcfb.screx.com.cn:18085/hlsnew1/channel1.m3u8
 石渠,http://m3u8channel.ganzitv.com/nmip-media/channellive/channel101661/playlist.m3u8
 荥经,http://tv.yunxya.com/channellive/yingjing.flv
 雅安文化生活,http://play.yunxya.com/channellive/whsh.m3u8
@@ -2361,6 +2352,7 @@ CCTV-1 综合,http://223.86.170.98:4500/rtp/239.10.0.57:5140$1080p
 昆明新闻综合,http://161.118.246.142:5678/KmProxy.php?id=xwzh
 昆明春城民生,http://161.118.246.142:5678/KmProxy.php?id=ccms
 昆明经济生活,http://161.118.246.142:5678/KmProxy.php?id=jjs
+玉溪综合,https://hwapi.yntv.net/r5fc3f/4kzlat_hd.m3u8
 丽江新闻综合,https://hwapi.yntv.net/ew265l/ke88o9.m3u8
 德宏新闻综合,https://zhzt.edehong.com:8001/srs1/live/1746104.flv
 红河州新闻综合,https://live.hh.cn/hhtv1/index.m3u8
@@ -2374,6 +2366,7 @@ CCTV-1 综合,http://223.86.170.98:4500/rtp/239.10.0.57:5140$1080p
 红河州,https://hwapi.yntv.net:443/ew265l/b4v0s0.m3u8
 福贡县,http://zb-live.ynurl.com/fugong/5dd91e43-da42-4d32-81ec-7354b2b36de7.m3u8
 陇川,https://zb-live.ynurl.com/longchuan/58f88df3-605e-4c57-865c-8e8f85241ca1.m3u8
+江川,https://zb-live.ynurl.com/jiangchuan/ad8dc86f-f35a-4203-85f0-dfd0eef52d18.m3u8
 芒市,https://zb-live.ynurl.com/mangshi/0fa89a84-37b5-4de4-8b92-63b19634c213.m3u8
 新平,https://zb-live.ynurl.com/xinping/2e2d3c0c-f9a4-4a4b-b1c1-f8b7b8be00d3.m3u8
 易门,https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m3u8
