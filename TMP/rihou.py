@@ -26,7 +26,7 @@ GENRE = "#genre#"
 
 # 全局排除关键词定义（用于分类排除）
 EXCLUDE_KEYWORDS = [
-    "轮播", "测试", "移动", "赛事", "内网", "限", "歌曲", "移动",
+    "轮播", "测试", "赛事", "内网", "限", "歌曲", "移动",
     "联通", "私密", "少儿", "体育", "记录", "听书", "老年", "解说", "监控",
     "DJ", "加入", "(内)", "韩剧", "专用", "动漫", "非诚", "向前冲", "百分百",
     "集结号", "好野", "行不行", "更新", "国际影院", "专用", "上海综合", "江西综合",
@@ -376,6 +376,8 @@ class TVSourceProcessor:
             "https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/temp.txt", "yuchen",
             "https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv",
             "https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT",
+            "http://nas.jqcykj.com:88","jqcy",
+            "https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt","组播",
         ]
 
         print(f"源URL: {len(urls)}个配置项")
